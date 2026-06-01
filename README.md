@@ -5,7 +5,7 @@
 
 <!-- Typing SVG — demolab is the maintained fork, always works -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=1000&color=00FFF0&center=true&vCenter=true&width=600&lines=Full+Stack+Developer+%F0%9F%9A%80;If+I+don%27t%2C+then+who+will%3F+%E2%9A%A1;React+%7C+Node+%7C+Python+%7C+Vue;Building+things+that+matter...;Code.+Ship.+Repeat.+%F0%9F%94%A5" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=1000&color=00FFF0&center=true&vCenter=true&width=600&lines=Third+Year+Engineering+Student+%F0%9F%9A%80;If+I+don%27t%2C+then+who+will%3F+%E2%9A%A1;Progressing...;Building+things+that+matter...;Code.+Ship.+Repeat.+%F0%9F%94%A5" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -77,6 +77,8 @@ const bhuvanesh = {
 
 <!-- streak-stats — demolab is the official maintained host, herokuapp is dead -->
 <img src="https://streak-stats.demolab.com/?user=bhuvaneshrn&theme=synthwave&background=0d0d0d&border=00fff0&ring=7b2ff7&fire=ff00c8&currStreakLabel=00fff0&sideLabels=00fff0&dates=ffffff&cache_seconds=1800" width="49%" />
+<p align="center"> <img height="170em" src="https://github-readme-stats-krishna.vercel.app/api?username=bhuvaneshrn&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" /> 
+  <img height="170em" src="https://github-readme-stats-krishna.vercel.app/api/top-langs/?username=bhuvaneshrn&layout=compact&theme=tokyonight&hide_border=true&count_private=true" /> </p>
 
 <br/>
 
@@ -84,39 +86,15 @@ const bhuvanesh = {
 </div>
 
 ---
-
-<div align="center">
-
-## 🚀 CURRENTLY IN THE LAB
-
-```
-╔══════════════════════════════════════════════════════╗
-║  ⚡ ACTIVE MISSION                                   ║
-║  ▸ Mastering Advanced React Patterns & Architecture  ║
-║                                                      ║
-║  📡 DOWNLOADING                                      ║
-║  ▸ System Design & Scalability                      ║
-║  ▸ TypeScript Deep Dive                             ║
-║                                                      ║
-║  🎯 NEXT TARGET                                      ║
-║  ▸ Ship something the world hasn't seen yet         ║
-╚══════════════════════════════════════════════════════╝
-```
-
-</div>
-
----
-
-
 <div align="center">
 
 ## 📈 CONTRIBUTION GRAPH
 
 <!-- activity graph — vercel deployment, stable -->
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=bhuvaneshrn&theme=react-dark&bg_color=0d0d0d&color=00fff0&line=7b2ff7&point=ff00c8&area=true&hide_border=false&border_color=00fff0" width="95%" />
-
 </div>
-
+🏆 GitHub Trophies 
+<div align="center"> <img src="https://github-trophies.vercel.app/?username=bhuvaneshrn&theme=tokyonight&no-frame=true&row=1&column=6" /> </div>
 ---
 
 <div align="center">
