@@ -141,16 +141,6 @@ A full-stack platform for students aged 7–25 to list, request, sell, rent, exc
 
 <div align="center">
 
-## 📈 Activity Graph
-
-<img width="95%" alt="Contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=bhuvaneshrn&theme=react-dark&bg_color=0d0d1a&color=aaaaaa&line=E63946&point=3b82f6&area=true&area_color=E63946&hide_border=false&border_color=E63946" />
-
-</div>
-
----
-
-<div align="center">
-
 <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d1a,50:1a0a2e,100:E63946&height=120&section=footer" />
 
 **🕷️ "With great power comes great responsibility."**
