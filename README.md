@@ -1,11 +1,11 @@
 <div align="center">
 
 <!-- Banner -->
-<img width="100%" alt="Bhuvanesh RN — Full-Stack Developer | AI/ML Enthusiast" src="https://capsule-render.vercel.app/api?type=venom&height=220&text=BHUVANESH%20RN&fontSize=72&color=0:0a0a0f,50:1a0a2e,100:0d0d1a&stroke=e63946&strokeWidth=2.5&fontColor=ffffff&animation=fadeIn&desc=Full-Stack%20Developer%20%7C%20AI%2FML%20Enthusiast&descSize=16&descAlignY=75&descAlign=50" />
+<img width="100%" alt="Bhuvanesh RN, Full Stack and Mobile App Developer" src="https://capsule-render.vercel.app/api?type=venom&height=220&text=BHUVANESH%20RN&fontSize=72&color=0:0a0a0f,50:1a0a2e,100:0d0d1a&stroke=e63946&strokeWidth=2.5&fontColor=E63946&animation=fadeIn&desc=Full%20Stack%20and%20Mobile%20App%20Developer&descSize=16&descAlignY=75&descAlign=50" />
 
 <!-- Typing SVG -->
 <a href="https://git.io/typing-svg">
-  <img alt="Typing intro" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=E63946&center=true&vCenter=true&width=620&lines=Third-year+CS+Engineer+%F0%9F%95%B7%EF%B8%8F;Technical+Co-Lead+Intern+%40+GrubGain;Building+AI-powered+tools+that+matter.;React+%7C+FastAPI+%7C+Python+%7C+Node.js;Always+shipping.+Always+learning.+%F0%9F%9A%80" />
+  <img alt="Typing intro" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=E63946&center=true&vCenter=true&width=620&lines=Third-year+Computer+Engineering+Student+%F0%9F%95%B7%EF%B8%8F;Full+Stack+%26+Mobile+App+Developer+%40+GrubGain;Tech+Lead+%40+Autiq+Africa;Building+AI-powered+tools+that+matter.;React+%7C+Next.js+%7C+FastAPI+%7C+Node.js;Always+shipping.+Always+learning.+%F0%9F%9A%80" />
 </a>
 
 <br/>
@@ -20,19 +20,19 @@
 
 ---
 
-<img align="right" alt="Developer coding animation" width="320" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
+<img align="right" alt="Developer coding animation" width="250" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
 
 ```javascript
 const bhuvanesh = {
-  name       : "Bhuvanesh RN",
-  alias      : "bhuvaneshrn",
-  role       : "Third-year CS Engineer",
-  currently  : "Technical Co-Lead Intern @ GrubGain",
-  stack      : ["React", "FastAPI", "Node.js", "Python", "Firebase"],
-  interests  : ["AI/ML", "Ethical Hacking", "System Design"],
-  learning   : ["Advanced React", "LLM Tooling", "Cybersecurity"],
-  openTo     : "Interesting collabs & open-source contributions",
-  fuelledBy  : "Coffee ☕ — the real MVP behind every commit"
+  role: "Third-year CE Student",
+  work: "Full Stack & Mobile Dev",
+  lead: "Autiq Africa",
+  stack: ["React", "Next.js",
+          "FastAPI", "Node.js"],
+  interests: ["AI/ML", "Security",
+              "System Design"],
+  openTo: "Collabs & open source",
+  fuelledBy: "Coffee ☕"
 };
 ```
 
@@ -42,41 +42,47 @@ const bhuvanesh = {
 
 ## 💼 Experience
 
-### JT GrubGain Private Limited — Technical Co-Lead Intern
+### JT GrubGain Private Limited — Full Stack & Mobile App Developer
 `Aug 2026 – Present`
 
-- Co-leading development of **GrubGain**, an AI-powered restaurant growth platform, as part of a five-member team.
-- Built **Autiq Africa**, a dealer intelligence platform for an international client, working directly with the project lead.
-- Joined after our team's project, **KidShare Hub**, was selected in GrubGain's evaluation round.
+- **[GrubGain](https://grubgain.com/):** backend services, REST APIs and LLM content generation for a restaurant growth platform with free POS, AI marketing and market intelligence.
+- **[Autiq Africa](https://autiqafrica.nextsaa.com/):** Tech Lead for a dealer intelligence platform serving automotive dealerships across Africa, currently in pre-launch.
+
+> 🔒 The source code for this work is in the company's private repositories, so it isn't on this profile. I'm happy to walk through what I built.
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🍽️ [GrubGain](https://grubgain.com/) — AI-Powered Restaurant Platform
-A restaurant growth platform that brings operations, AI-driven marketing, market intelligence and customer engagement into one place.
+### 🎓 [CampusProof IQ](https://github.com/bhuvaneshrn/CampusProof_IQ)
+Campus placement platform for students, placement cells, mentors and recruiters, with a separate portal for each of 8 roles, AI resume tools, GitHub skill verification and an audit trail. Team project for Qussar 5.0.
 
-- **Features:** POS & restaurant management · AI social media marketing · Content Studio · **Market IQ** competitor analysis · loyalty & rewards · campaigns · business analytics
-- **My role:** Technical Co-Lead. I worked on the website with the team and contributed to Market IQ.
+`Next.js` `TypeScript` `FastAPI` `PostgreSQL` `Redis` `Docker`
 
-[![Live](https://img.shields.io/badge/Live-grubgain.com-E63946?style=flat-square&logo=googlechrome&logoColor=white)](https://grubgain.com/)
+[![Live](https://img.shields.io/badge/Live-CampusProof%20IQ-E63946?style=flat-square&logo=googlechrome&logoColor=white)](https://campusproofiq.onrender.com) [![Repo](https://img.shields.io/badge/Repo-CampusProof__IQ-1a0a2e?style=flat-square&logo=github&logoColor=white)](https://github.com/bhuvaneshrn/CampusProof_IQ)
 
-### 🚗 [Autiq Africa](https://autiqafrica.nextsaa.com/) — Dealer Intelligence Platform · *International client*
-*Smarter decisions. Stronger businesses. Across Africa.* One platform that connects automotive dealerships, workshops, technicians and customers.
+### 🌍 [AURORA](https://github.com/bhuvaneshrn/AURORA)
+Multi-agent disaster response coordinator. Eight AI agents verify, triage and prioritise incoming signals, then propose resources for a human to approve. Capstone for the Kaggle AI Agents Intensive.
 
-- **Features:** Dealer & workshop management · quotations & customer approvals · payments & business intelligence · enterprise administration
-- **What I gained:** experience on an international client project, multi-role application design, and handling requirements that kept changing
+`Python` `Google ADK` `Gemini` `MCP` `FastAPI` `React`
 
-[![Live](https://img.shields.io/badge/Live-Autiq%20Africa-E63946?style=flat-square&logo=googlechrome&logoColor=white)](https://autiqafrica.nextsaa.com/)
+[![Demo](https://img.shields.io/badge/Demo-YouTube-E63946?style=flat-square&logo=youtube&logoColor=white)](https://youtu.be/jIDXM4iOL18) [![Repo](https://img.shields.io/badge/Repo-AURORA-1a0a2e?style=flat-square&logo=github&logoColor=white)](https://github.com/bhuvaneshrn/AURORA)
 
-### 🤝 [KidShare Hub](https://github.com/bhuvaneshrn/KidsShareHub) — Trusted Campus Sharing Platform
-A full-stack platform for students aged 7–25 to list, request, sell, rent, exchange or give away items, and book sports turf slots. Verified interactions, role-based access, trust ratings and exchange confirmations keep the community safe.
+### 🔍 [ReconX](https://github.com/bhuvaneshrn/ReconX)
+Passive security reconnaissance dashboard. Combines WHOIS, DNS, subdomain, HTTP header and Shodan data into one report with an AI risk summary.
 
-- **My role:** Team Lead & Backend Developer for a four-member team. I handled authentication, role-based access, the item request and exchange lifecycle, and coordination across backend, database and UI/UX.
-- **Stack:** React · Firebase Authentication · Cloud Firestore · JavaScript
-- **Takeaway:** I wasn't sure we'd be selected, but the project got us through GrubGain's evaluation and led to my internship. It taught me not to let self-doubt overshadow the work.
+`React` `TypeScript` `FastAPI` `PostgreSQL` `D3.js`
+
+[![Live](https://img.shields.io/badge/Live-ReconX-E63946?style=flat-square&logo=googlechrome&logoColor=white)](https://recon-x-zeta.vercel.app) [![Repo](https://img.shields.io/badge/Repo-ReconX-1a0a2e?style=flat-square&logo=github&logoColor=white)](https://github.com/bhuvaneshrn/ReconX)
+
+### 🤝 [KidShare Hub](https://github.com/bhuvaneshrn/KidsShareHub)
+Campus marketplace where students sell, rent, exchange or give away items, with meetup codes, trust ratings and turf booking. I led a team of four and built the backend. This project led to my internship at GrubGain.
+
+`React` `Firebase Auth` `Cloud Firestore`
 
 [![Repo](https://img.shields.io/badge/Repo-KidsShareHub-1a0a2e?style=flat-square&logo=github&logoColor=white)](https://github.com/bhuvaneshrn/KidsShareHub)
+
+**More:** [SkillMap](https://github.com/bhuvaneshrn/SkillMap) (AI career roadmaps) · [GigSaver](https://github.com/bhuvaneshrn/GigSaver) (adaptive savings app for gig workers) · [DSA Visualizer](https://github.com/bhuvaneshrn/DSA_Visualizer) (step-by-step algorithm animations)
 
 ---
 
@@ -86,7 +92,7 @@ A full-stack platform for students aged 7–25 to list, request, sell, rent, exc
 
 ### 🎨 Frontend
 ![React](https://img.shields.io/badge/React-%23E63946.svg?style=for-the-badge&logo=react&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js-%231a0a2e.svg?style=for-the-badge&logo=vuedotjs&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-%231a0a2e.svg?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-%230d0d1a.svg?style=for-the-badge&logo=typescript&logoColor=3b82f6)
 ![JavaScript](https://img.shields.io/badge/JavaScript-%231a0a2e.svg?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
 ![TailwindCSS](https://img.shields.io/badge/TailwindCSS-%23E63946.svg?style=for-the-badge&logo=tailwindcss&logoColor=white)
@@ -99,6 +105,7 @@ A full-stack platform for students aged 7–25 to list, request, sell, rent, exc
 ![Python](https://img.shields.io/badge/Python-%230d0d1a.svg?style=for-the-badge&logo=python&logoColor=3b82f6)
 ![Express](https://img.shields.io/badge/Express-%231a0a2e.svg?style=for-the-badge&logo=express&logoColor=white)
 ![Google Gemini](https://img.shields.io/badge/Gemini%20API-%23E63946.svg?style=for-the-badge&logo=googlegemini&logoColor=white)
+![Google ADK](https://img.shields.io/badge/Google%20ADK-%230d0d1a.svg?style=for-the-badge&logo=google&logoColor=white)
 
 ### 🛢️ Databases & DevOps
 ![Firebase](https://img.shields.io/badge/Firebase-%230d0d1a.svg?style=for-the-badge&logo=firebase&logoColor=FFCA28)
@@ -116,8 +123,8 @@ A full-stack platform for students aged 7–25 to list, request, sell, rent, exc
 
 ## 📊 GitHub Stats
 
-<img width="49%" alt="GitHub stats" src="https://github-readme-stats-krishna.vercel.app/api?username=bhuvaneshrn&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&title_color=E63946&icon_color=3b82f6&text_color=ffffff&bg_color=0d0d1a" />
-<img width="49%" alt="Top languages" src="https://github-readme-stats-krishna.vercel.app/api/top-langs/?username=bhuvaneshrn&layout=compact&theme=tokyonight&hide_border=true&title_color=E63946&text_color=ffffff&bg_color=0d0d1a" />
+<img width="49%" alt="GitHub stats" src="https://github-readme-stats-krishna.vercel.app/api?username=bhuvaneshrn&show_icons=true&hide_rank=true&theme=tokyonight&hide_border=true&count_private=true&title_color=E63946&icon_color=3b82f6&text_color=ffffff&bg_color=0d0d1a" />
+<img width="49%" alt="Top languages" src="https://github-readme-stats-krishna.vercel.app/api/top-langs/?username=bhuvaneshrn&layout=compact&hide=jupyter%20notebook,html&theme=tokyonight&hide_border=true&title_color=E63946&text_color=ffffff&bg_color=0d0d1a" />
 
 <img width="98%" alt="GitHub streak" src="https://streak-stats.demolab.com/?user=bhuvaneshrn&theme=dark&background=0d0d1a&border=E63946&ring=E63946&fire=3b82f6&currStreakLabel=ffffff&sideLabels=aaaaaa&dates=aaaaaa&sideNums=ffffff&currStreakNum=E63946" />
 
