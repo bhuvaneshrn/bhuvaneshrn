@@ -43,7 +43,7 @@ const bhuvanesh = {
 ## 💼 Experience
 
 ### JT GrubGain Private Limited — Full Stack & Mobile App Developer
-`Aug 2026 – Present`
+`Jul 2026 – Present`
 
 - **[GrubGain](https://grubgain.com/):** backend services, REST APIs and LLM content generation for a restaurant growth platform with free POS, AI marketing and market intelligence.
 - **[Autiq Africa](https://autiqafrica.nextsaa.com/):** Tech Lead for a dealer intelligence platform serving automotive dealerships across Africa, currently in pre-launch.
