@@ -46,6 +46,7 @@ const bhuvanesh = {
 `Jul 2026 – Present`
 
 - **[GrubGain](https://grubgain.com/):** backend services, REST APIs and LLM content generation for a restaurant growth platform with free POS, AI marketing and market intelligence.
+- **GrubGain mobile app:** rebuilt the full website as a mobile app, implementing a teammate's UI/UX designs.
 - **[Autiq Africa](https://autiqafrica.nextsaa.com/):** Tech Lead for a dealer intelligence platform serving automotive dealerships across Africa, currently in pre-launch.
 
 > 🔒 The source code for this work is in the company's private repositories, so it isn't on this profile. I'm happy to walk through what I built.
